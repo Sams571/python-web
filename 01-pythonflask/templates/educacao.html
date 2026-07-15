@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+ 
+{% block content %}
+<h2> Educação</h2>
+ 
+<form method="POST">
+    <input type="=number" stop="0.01" name="nota1" placeholder="Nota1" required>
+    <input type="number" stop="0.01" name="nota2" placeholder="Nota2" required>
+    <button type="submit">Calcular</button>
+</form>
+
+{% if media %}
+<p>Média: {{media}}</p>
+<p>Status: {{ Status}}</p>
+{% endif %}
+
+{% endblock%}
+ 
+ #POST método de envio de dados
+ #placeholder: informa o que tem que escrer na barra sem ser interativo
+ #ele some quando escreve o testo de acordo 
