@@ -5,20 +5,19 @@
 {% block conteudo %}
 <div class="card">
     <div class="card-header">
-    <a
-        name=""
-        id=""
-        class="btn btn-success"
-        href="{% url 'criar' %}"
-        role="button"
-        >Adicionar novo livro</a
-    >
-    
+        <a
+            name=""
+            id=""
+            class="btn btn-success"
+            href="{% url 'criar' %}"
+            role="button"
+            >Adicionar novo livro</a
+        >
+        
     </div>
-
+    
     <div class="card-body">
         <h4 class="card-title">Livros</h4>
-        <p class="card-text"></p>
         <div
             class="table-responsive"
         >
@@ -28,26 +27,51 @@
                 <thead>
                     <tr>
                         <th scope="col">ID</th>
-                        <th scope="col">Títulos</th>
-                         <th scope="col">Imagem</th>
+                        <th scope="col">Título</th>
+                        <th scope="col">Imagem</th>
                         <th scope="col">Descrição</th>
                         <th scope="col">Ações</th>
                     </tr>
                 </thead>
                 <tbody>
-                    <tr class>
-                        <td >1</td>
-                        <td>Framework Django para Iniciantes</Frame></td>
+                    <tr>
+                        <td>1</td>
+                        <td>Framework Django para Iniciantes</td>
                         <td>imagem.jpg</td>
-                        <td>Framework Django para Iniciantes tem como objetivo ensinar...</Frame></td>      
-                        <td>Alterar | Excluir</td>
+                        <td>o Framework Django para iniciantes tem como objetivo ensinar...</td>
+                        <td>
+                            <a
+                                name=""
+                                id=""
+                                class="btn btn-info"
+                                href="{% url 'alterar' %}"
+                                role="button"
+                                >Alterar</a
+                            >
+                            
+                            
+                            | 
+                            
+                            <a
+                                name=""
+                                id=""
+                                class="btn btn-danger"
+                                href="#"
+                                role="button"
+                                >Excluir</a
+                            >
+                            
+                        
+                        </td>
                     </tr>
                 </tbody>
             </table>
         </div>
         
+        
     </div>
     <div class="card-footer text-body-secondary"></div>
 </div>
+
 
 {% endblock %}
